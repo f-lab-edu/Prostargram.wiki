@@ -1,12 +1,1 @@
 # 목차
-
-- [Wireframe (화면 설계서)](https://github.com/f-lab-edu/Prostargram/wiki/1.-WireFrame-(화면-설계서))
-
-- [Policy Define (정책 정의)](https://github.com/f-lab-edu/Prostargram/wiki/2.-Policy-Define-(정책-정의))
-
-- [API List](https://docs.google.com/spreadsheets/d/1I3pSpYNPcDvywl_zInP1GLq7_rCxObxCukTIYlzoHdc/edit?usp=sharing)
-- Architecture
-
-- [ERD](https://www.erdcloud.com/d/KAnjoetqKtAB7NAWW)
-
-- Usecase
