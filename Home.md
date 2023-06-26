@@ -7,6 +7,7 @@
 - [API List](https://docs.google.com/spreadsheets/d/1I3pSpYNPcDvywl_zInP1GLq7_rCxObxCukTIYlzoHdc/edit?usp=sharing)
 - Architecture
 
-- [ERD](https://www.erdcloud.com/d/KAnjoetqKtAB7NAWW)
+- (변경 전) [ERD](https://www.erdcloud.com/d/KAnjoetqKtAB7NAWW)
+- (변경 후) [ERD](https://www.erdcloud.com/d/hEgj7bqo74tKeZNcM)
 
 - Usecase
