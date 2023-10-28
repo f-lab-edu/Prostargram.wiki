@@ -5,6 +5,7 @@
 - [Policy Define (정책 정의)](https://github.com/f-lab-edu/Prostargram/wiki/4.-Policy-Define-(%EC%A0%95%EC%B1%85-%EC%A0%95%EC%9D%98))
 
 - [API List](https://docs.google.com/spreadsheets/d/1I3pSpYNPcDvywl_zInP1GLq7_rCxObxCukTIYlzoHdc/edit?usp=sharing)
+- Sequence Diagram
 - Architecture
 
 - (변경 전) [ERD](https://www.erdcloud.com/d/KAnjoetqKtAB7NAWW)
