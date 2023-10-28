@@ -1,4 +1,12 @@
-## Sequence Diagram
+# Sequence Diagram
 
 주요 로직에 대한 Sequence Diagram을 정리한 페이지입니다.
+
+## 게시물 생성
+게시물 생성은 Template Method Pattern을 이용해 구현했습니다.
+
+### 일반 게시물 생성
 ![일반 게시물 생성](https://www.mermaidchart.com/raw/eb6fe747-3f46-4eeb-ac35-d0f12e274130?version=v0.1&theme=dark&format=svg)
+
+### 토론 게시물 생성
+![토론 게시물 생성](https://www.mermaidchart.com/raw/c23b2681-1bda-4d1f-8f8c-1f13905ed9be?version=v0.1&theme=dark&format=svg)
