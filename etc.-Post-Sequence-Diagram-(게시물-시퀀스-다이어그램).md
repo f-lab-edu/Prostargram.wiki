@@ -1,6 +1,4 @@
-# Sequence Diagram
-
-주요 로직에 대한 Sequence Diagram을 정리한 페이지입니다.
+# Post Sequence Diagram
 
 ## 게시물 생성
 게시물 생성은 Template Method Pattern을 이용해 구현했습니다.
