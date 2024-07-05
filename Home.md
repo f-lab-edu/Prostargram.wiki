@@ -8,4 +8,4 @@
 5. [변경 전 ERD](https://www.erdcloud.com/d/hEgj7bqo74tKeZNcM) / [변경 후 ERD](https://www.erdcloud.com/d/RCprTk7yCrjyE7kWq)
 6. Usecase
 7. [API List](https://docs.google.com/spreadsheets/d/1I3pSpYNPcDvywl_zInP1GLq7_rCxObxCukTIYlzoHdc/edit?usp=sharing)
-8. [Sequence Diagram](https://github.com/f-lab-edu/Prostargram/wiki/Sequence-Diagram) 
+8. [Sequence Diagram](https://github.com/f-lab-edu/Prostargram/wiki/etc.-Post-Sequence-Diagram-(%EA%B2%8C%EC%8B%9C%EB%AC%BC-%EC%8B%9C%ED%80%80%EC%8A%A4-%EB%8B%A4%EC%9D%B4%EC%96%B4%EA%B7%B8%EB%9E%A8)) 
