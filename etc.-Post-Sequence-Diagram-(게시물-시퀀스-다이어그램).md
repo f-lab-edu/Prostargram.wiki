@@ -1,5 +1,5 @@
 # Post Sequence Diagram
-## ![회원 가입 전체 로직](https://github.com/f-lab-edu/Prostargram/wiki/회원가입)
+## [회원 가입 전체 로직](https://github.com/f-lab-edu/Prostargram/wiki/회원가입)
 ## 게시물 생성 로직 설명
 
 ## 게시물 생성
