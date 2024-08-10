@@ -1,4 +1,6 @@
 # Post Sequence Diagram
+## 회원 가입 전체 로직 설명
+## 게시물 생성 로직 설명
 
 ## 게시물 생성
 게시물 생성은 Template Method Pattern을 이용해 구현했습니다.
