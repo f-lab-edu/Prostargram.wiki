@@ -2,7 +2,7 @@
 해당 문서는 Swagger와 함께 프론트 개발자 분들이 확인하셔야 할 API 사용 방법과 주의할 점, 고려하셔야 할 점 등을 모아 놓은 문서이다.
 
 ### 회원가입
-1. 이메일 인증 코드 전송 API
+1. [이메일 인증 코드 전송 API](https://github.com/f-lab-edu/Prostargram/wiki/%EC%9D%B4%EB%A9%94%EC%9D%BC-%EC%9D%B8%EC%A6%9D-%EC%BD%94%EB%93%9C-%EC%A0%84%EC%86%A1-API)
 2. 이메일 인증 코드 검증 API
 3. 닉네임 중복 확인 API
 4. 회원가입 API
