@@ -1,5 +1,3 @@
-## 🗂️ Index
-
 [Wireframe](https://github.com/f-lab-edu/Prostargram/wiki/1.-WireFrame-(화면-설계서))
 
 [Prototype](https://github.com/f-lab-edu/Prostargram/wiki/2.-Prototype-(%ED%94%84%EB%A1%9C%ED%86%A0%ED%83%80%EC%9E%85))
